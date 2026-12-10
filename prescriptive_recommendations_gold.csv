@@ -1,0 +1,2 @@
+node,reference_hour_utc,co2_mean_ppm,pm25_mean_ug_m3,humidity_mean_pct,predicted_co2_15m_ppm,recommendations,threshold_profile
+gold,2023-10-13 08:00:00+00:00,714.5258235294118,6.334268403361348,43.02296554621848,716.8902013376174,Tidak ada parameter yang melewati ambang demonstrasi saat ini; lanjutkan pemantauan rutin.,demonstration_only_not_regulatory

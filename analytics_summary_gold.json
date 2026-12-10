@@ -1,0 +1,40 @@
+{
+  "source_dataset": "Indoor Air Quality Monitoring @ Brindisi Airport",
+  "selected_node": "gold",
+  "raw_filename": "complete_measure_node_airport_gold.csv",
+  "raw_bytes": 1134785700,
+  "staging_raw_rows": 7105451,
+  "etl_raw_rows": 7105451,
+  "rows_after_chunk_transform": 7105451,
+  "curated_unique_rows": 7105451,
+  "global_duplicate_rows_removed": 0,
+  "invalid_timestamp_rows": 0,
+  "missing_id_rows": 0,
+  "duplicate_id_within_chunk_rows": 0,
+  "timestamp_unit": "datetime_string_assumed_UTC",
+  "first_timestamp_utc": "2022-10-27 10:55:14+00:00",
+  "last_timestamp_utc": "2023-10-13 08:04:21+00:00",
+  "predictive_metrics": {
+    "target": "CO2 mean 15 minutes ahead",
+    "aggregation_interval": "5 minutes",
+    "forecast_horizon_minutes": 15,
+    "train_rows": 41685,
+    "test_rows": 10422,
+    "model": "HistGradientBoostingRegressor",
+    "mae_ppm": 30.382394407047194,
+    "rmse_ppm": 45.759238964289615,
+    "r2": 0.9074280460832314,
+    "baseline_persistence_mae_ppm": 33.58199946501319,
+    "baseline_persistence_rmse_ppm": 49.050806310982345
+  },
+  "prescriptive_thresholds_demo_only": {
+    "co2_alert_ppm": 1000.0,
+    "pm25_alert_ug_m3": 25.0,
+    "humidity_range_pct": [
+      30.0,
+      70.0
+    ]
+  },
+  "storage_note": "Parquet menyimpan data sensor rinci; MongoDB hanya untuk agregat dan hasil analitik.",
+  "data_note": "Dataset historis; bukan live stream. Threshold prescriptive bukan standar regulasi."
+}
