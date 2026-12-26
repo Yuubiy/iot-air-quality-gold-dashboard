@@ -92,8 +92,7 @@ def arti_param(col):
     info = PARAMS.get(col)
     return info['arti'] if info else ''
 
-hdr = '<div class="app-head"><div class="app-title">IoT Air Quality - Gold Node</div>'
-hdr += '<div class="app-sub">Monitoring kualitas udara di Bandara Brindisi (Italia) dari sensor IoT bernama node &quot;Gold&quot; &mdash; nama titik sensornya, bukan emas. Data yang ditampilkan adalah data historis (rekaman masa lalu), bukan siaran langsung.</div></div>'
+hdr = '<div class="app-head"><div class="app-title">IoT Air Quality - Gold Node</div></div>'
 st.markdown(hdr, unsafe_allow_html=True)
 page = st.sidebar.radio('Navigasi', ['Ringkasan', 'CO2 & Prediksi', 'Partikulat', 'Kondisi Lingkungan', 'Diagnostik & Rekomendasi', 'Data Explorer'])
 st.sidebar.markdown('Pilih halaman untuk melihat ringkasan, prediksi, partikulat, kondisi lingkungan, diagnostik, dan data mentah.')
